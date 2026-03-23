@@ -1,0 +1,12 @@
+# spec-steer
+
+> Privacy-preserving personalized LLM generation via the Draft-Verify-Recover speculative decoding pipeline.
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+- [spec_steer.py](spec_steer.py): Full implementation — distribution utilities, LanguageModel protocol, NGramModel, EdgeModel, draft/verify/recover pipeline, privacy utilities
+- [test_spec_steer.py](test_spec_steer.py): Pytest test suite covering all components and pipeline stages
+- [Makefile](Makefile): Build and test commands
+- [pyproject.toml](pyproject.toml): Python package metadata
